@@ -3,23 +3,50 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Política de Privacidade - Akudama Dungeon</title>
+    <title>Política de Privacidade / Privacy Policy / プライバシーポリシー - Akudama Dungeon</title>
     <style>
         body {
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-            line-height: 1.6;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, "Hiragino Kaku Gothic ProN", "Yu Gothic", Meiryo, sans-serif;
+            line-height: 1.65;
             color: #222;
             background-color: #f9f9f9;
             margin: 0;
             padding: 20px;
         }
         .container {
-            max-width: 720px;
+            max-width: 760px;
             margin: 0 auto;
             background: #fff;
             padding: 32px;
             border-radius: 8px;
             box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+        }
+        .lang-switcher {
+            display: flex;
+            gap: 8px;
+            margin-bottom: 20px;
+            flex-wrap: wrap;
+        }
+        .lang-btn {
+            border: 1px solid #ccc;
+            background: #f4f4f4;
+            color: #222;
+            padding: 8px 14px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 0.9rem;
+            font-weight: 600;
+        }
+        .lang-btn.active {
+            background: #222;
+            color: #fff;
+            border-color: #222;
+        }
+        .lang-section {
+            display: none;
+        }
+        .lang-section.active {
+            display: block;
         }
         h1 {
             font-size: 1.8rem;
@@ -51,42 +78,162 @@
 </head>
 <body>
     <div class="container">
-        <h1>Política de Privacidade</h1>
-        <p class="meta"><strong>Aplicativo:</strong> Akudama Dungeon<br>
-        <strong>Desenvolvedor:</strong> proxlu<br>
-        <strong>Última atualização:</strong> Novembro de 2026</p>
+        <div class="lang-switcher" role="navigation" aria-label="Language switcher">
+            <button type="button" class="lang-btn active" data-lang="pt">Português</button>
+            <button type="button" class="lang-btn" data-lang="en">English</button>
+            <button type="button" class="lang-btn" data-lang="ja">日本語</button>
+        </div>
 
-        <h2>1. Visão Geral</h2>
-        <p>Esta Política de Privacidade descreve como o jogo <strong>Akudama Dungeon</strong> lida com as informações dos usuários. O aplicativo foi desenvolvido como uma experiência totalmente offline e respeita integralmente a sua privacidade.</p>
+        <!-- PORTUGUÊS -->
+        <section id="lang-pt" class="lang-section active">
+            <h1>Política de Privacidade</h1>
+            <p class="meta"><strong>Aplicativo:</strong> Akudama Dungeon<br>
+            <strong>Desenvolvedor:</strong> proxlu<br>
+            <strong>Última atualização:</strong> Novembro de 2026</p>
 
-        <h2>2. Coleta e Uso de Dados</h2>
-        <p><strong>Nós não coletamos, armazenamos em servidores externos, compartilhamos ou vendemos quaisquer dados pessoais ou identificáveis dos usuários.</strong></p>
-        <ul>
-            <li>O jogo não exige cadastro, login ou criação de conta.</li>
-            <li>O jogo não utiliza SDKs de anúncios (AdMob ou similares).</li>
-            <li>O jogo não utiliza ferramentas de rastreamento, telemetria ou análise de comportamento (Analytics).</li>
-            <li>O jogo não solicita acesso à localização, câmera, microfone, contatos ou arquivos externos do dispositivo.</li>
-        </ul>
+            <h2>1. Visão Geral</h2>
+            <p>Esta Política de Privacidade descreve como o jogo <strong>Akudama Dungeon</strong> lida com as informações dos usuários. O aplicativo foi desenvolvido como uma experiência totalmente offline e respeita integralmente a sua privacidade.</p>
 
-        <h2>3. Armazenamento Local (Salvamentos e Configurações)</h2>
-        <p>Para o funcionamento básico do jogo, arquivos de progresso (<em>save games</em>) e preferências de configuração (como volume de áudio e ajustes de interface) são gravados exclusivamente na memória interna local do seu dispositivo, no diretório privado reservado ao aplicativo pelo sistema operacional Android.</p>
-        <p>Esses dados nunca saem do seu aparelho, não são transmitidos pela internet e são removidos automaticamente caso você limpe os dados do aplicativo ou desinstale o jogo.</p>
+            <h2>2. Coleta e Uso de Dados</h2>
+            <p><strong>Nós não coletamos, armazenamos em servidores externos, compartilhamos ou vendemos quaisquer dados pessoais ou identificáveis dos usuários.</strong></p>
+            <ul>
+                <li>O jogo não exige cadastro, login ou criação de conta.</li>
+                <li>O jogo não utiliza SDKs de anúncios (AdMob ou similares).</li>
+                <li>O jogo não utiliza ferramentas de rastreamento, telemetria ou análise de comportamento (Analytics).</li>
+                <li>O jogo não solicita acesso à localização, câmera, microfone, contatos ou arquivos externos do dispositivo.</li>
+            </ul>
 
-        <h2>4. Serviços de Terceiros e Motor de Jogo</h2>
-        <p>O <strong>Akudama Dungeon</strong> foi desenvolvido utilizando o motor de código aberto <strong>Godot Engine</strong>, compilado sem módulos de rede ativa ou coleta de métricas. A distribuição ocorre através da Google Play Store, cujas próprias políticas de privacidade e termos de serviço regem o processo de download, pagamento e instalação na loja.</p>
+            <h2>3. Armazenamento Local (Salvamentos e Configurações)</h2>
+            <p>Para o funcionamento básico do jogo, arquivos de progresso (<em>save games</em>) e preferências de configuração (como volume de áudio e ajustes de interface) são gravados exclusivamente na memória interna local do seu dispositivo, no diretório privado reservado ao aplicativo pelo sistema operacional Android.</p>
+            <p>Esses dados nunca saem do seu aparelho, não são transmitidos pela internet e são removidos automaticamente caso você limpe os dados do aplicativo ou desinstale o jogo.</p>
 
-        <h2>5. Privacidade de Crianças</h2>
-        <p>Como o aplicativo não coleta nenhum tipo de dado pessoal ou informação de uso, ele está em conformidade com as diretrizes de proteção à privacidade infantil (incluindo COPPA e LGPD).</p>
+            <h2>4. Serviços de Terceiros e Motor de Jogo</h2>
+            <p>O <strong>Akudama Dungeon</strong> foi desenvolvido utilizando o motor de código aberto <strong>Godot Engine</strong>, compilado sem módulos de rede ativa ou coleta de métricas. A distribuição ocorre através da Google Play Store, cujas próprias políticas de privacidade e termos de serviço regem o processo de download, pagamento e instalação na loja.</p>
 
-        <h2>6. Alterações nesta Política</h2>
-        <p>Caso futuras atualizações do jogo introduzam recursos online ou modifiquem a forma como os dados locais são tratados, esta página será atualizada antes da publicação da nova versão na Google Play Store.</p>
+            <h2>5. Privacidade de Crianças</h2>
+            <p>Como o aplicativo não coleta nenhum tipo de dado pessoal ou informação de uso, ele está em conformidade com as diretrizes de proteção à privacidade infantil (incluindo COPPA e LGPD).</p>
 
-        <h2>7. Contato</h2>
-        <p>Em caso de dúvidas sobre esta Política de Privacidade, entre em contato com o desenvolvedor pelo e-mail: <strong>proxlu.grievous320@passinbox.com</strong></p>
+            <h2>6. Alterações nesta Política</h2>
+            <p>Caso futuras atualizações do jogo introduzam recursos online ou modifiquem a forma como os dados locais são tratados, esta página será atualizada antes da publicação da nova versão na Google Play Store.</p>
 
-        <footer>
-            &copy; 2026 proxlu. Todos os direitos reservados.
-        </footer>
+            <h2>7. Contato</h2>
+            <p>Em caso de dúvidas sobre esta Política de Privacidade, entre em contato com o desenvolvedor pelo e-mail: <strong>proxlu.grievous320@passinbox.com</strong></p>
+
+            <footer>
+                &copy; 2026 proxlu. Todos os direitos reservados.
+            </footer>
+        </section>
+
+        <!-- ENGLISH -->
+        <section id="lang-en" class="lang-section">
+            <h1>Privacy Policy</h1>
+            <p class="meta"><strong>Application:</strong> Akudama Dungeon<br>
+            <strong>Developer:</strong> proxlu<br>
+            <strong>Last updated:</strong> November 2026</p>
+
+            <h2>1. Overview</h2>
+            <p>This Privacy Policy explains how the game <strong>Akudama Dungeon</strong> handles user information. The application is designed as a completely offline experience and fully respects your privacy.</p>
+
+            <h2>2. Data Collection and Use</h2>
+            <p><strong>We do not collect, store on external servers, share, or sell any personal or identifiable user data.</strong></p>
+            <ul>
+                <li>The game does not require registration, login, or account creation.</li>
+                <li>The game does not use advertising SDKs (such as AdMob or similar services).</li>
+                <li>The game does not use tracking, telemetry, or behavioral analytics tools.</li>
+                <li>The game does not request access to your device's location, camera, microphone, contacts, or external storage files.</li>
+            </ul>
+
+            <h2>3. Local Storage (Saves and Settings)</h2>
+            <p>For basic game functionality, save files (<em>save games</em>) and configuration preferences (such as audio volume and interface adjustments) are written exclusively to your device's local internal storage, within the private directory reserved for the app by the Android operating system.</p>
+            <p>This data never leaves your device, is never transmitted over the internet, and is automatically removed if you clear app data or uninstall the game.</p>
+
+            <h2>4. Third-Party Services and Game Engine</h2>
+            <p><strong>Akudama Dungeon</strong> was built using the open-source <strong>Godot Engine</strong>, compiled without active network modules or metric collection. Distribution takes place through the Google Play Store, whose own privacy policies and terms of service govern the download, payment, and installation process on the store.</p>
+
+            <h2>5. Children's Privacy</h2>
+            <p>Because the application does not collect any personal data or usage information, it complies with children's privacy protection guidelines (including COPPA and LGPD).</p>
+
+            <h2>6. Changes to This Policy</h2>
+            <p>If future updates to the game introduce online features or change how local data is handled, this page will be updated prior to releasing the new version on the Google Play Store.</p>
+
+            <h2>7. Contact</h2>
+            <p>If you have questions about this Privacy Policy, contact the developer by email at: <strong>proxlu.grievous320@passinbox.com</strong></p>
+
+            <footer>
+                &copy; 2026 proxlu. All rights reserved.
+            </footer>
+        </section>
+
+        <!-- 日本語 -->
+        <section id="lang-ja" class="lang-section">
+            <h1>プライバシーポリシー</h1>
+            <p class="meta"><strong>アプリ名：</strong> Akudama Dungeon<br>
+            <strong>開発者：</strong> proxlu<br>
+            <strong>最終更新日：</strong> 2026年11月</p>
+
+            <h2>1. 概要</h2>
+            <p>本プライバシーポリシーは、ゲーム<strong>Akudama Dungeon</strong>におけるユーザー情報の取り扱いについて説明するものです。本アプリは完全オフライン体験として設計されており、ユーザーのプライバシーを尊重します。</p>
+
+            <h2>2. データの収集と利用</h2>
+            <p><strong>開発者は、ユーザーの個人データや識別可能な情報を収集、外部サーバーへ保存、共有、または販売することは一切ありません。</strong></p>
+            <ul>
+                <li>会員登録、ログイン、アカウント作成は不要です。</li>
+                <li>広告SDK（AdMobなど）は使用していません。</li>
+                <li>トラッキング、テレメトリ、行動分析（Analytics）ツールは使用していません。</li>
+                <li>位置情報、カメラ、マイク、連絡先、外部ストレージファイルへのアクセス要求はありません。</li>
+            </ul>
+
+            <h2>3. ローカルストレージ（セーブデータと設定）</h2>
+            <p>ゲームの基本動作のため、セーブデータおよび設定項目（音量やUI調整など）は、Android OSによってアプリ専用に割り当てられた端末内のプライベート領域にのみ保存されます。</p>
+            <p>これらのデータが端末外へ送信されることはなく、アプリデータの消去やゲームのアンインストールを行うと自動的に削除されます。</p>
+
+            <h2>4. サードパーティサービスとゲームエンジン</h2>
+            <p><strong>Akudama Dungeon</strong>はオープンソースの<strong>Godot Engine</strong>を使用して開発されており、アクティブな通信モジュールや指標収集機能を含めずにビルドされています。配信はGoogle Playストアを通じて行われ、ダウンロード、決済、インストールに関する規約やプライバシーポリシーはGoogle Playストアの規定に従います。</p>
+
+            <h2>5. 子どものプライバシー</h2>
+            <p>本アプリは個人情報や利用情報を一切収集しないため、子どものプライバシー保護に関する各種ガイドライン（COPPAやLGPDを含む）に準拠しています。</p>
+
+            <h2>6. ポリシーの変更</h2>
+            <p>今後のアップデートでオンライン機能が追加されたり、ローカルデータの取り扱いが変更されたりする場合は、Google Playストアでの新バージョン公開前に本ページを更新します。</p>
+
+            <h2>7. お問い合わせ</h2>
+            <p>本プライバシーポリシーに関するご質問は、開発者メールまでご連絡ください：<strong>proxlu.grievous320@passinbox.com</strong></p>
+
+            <footer>
+                &copy; 2026 proxlu. All rights reserved.
+            </footer>
+        </section>
     </div>
+
+    <script>
+        (function () {
+            const buttons = document.querySelectorAll('.lang-btn');
+            const sections = document.querySelectorAll('.lang-section');
+            const langMap = { pt: 'pt-BR', en: 'en', ja: 'ja' };
+
+            function setLanguage(lang) {
+                buttons.forEach((btn) => {
+                    btn.classList.toggle('active', btn.dataset.lang === lang);
+                });
+                sections.forEach((sec) => {
+                    sec.classList.toggle('active', sec.id === 'lang-' + lang);
+                });
+                document.documentElement.lang = langMap[lang] || 'pt-BR';
+            }
+
+            buttons.forEach((btn) => {
+                btn.addEventListener('click', () => setLanguage(btn.dataset.lang));
+            });
+
+            const browserLang = (navigator.language || 'pt').toLowerCase();
+            if (browserLang.startsWith('ja')) {
+                setLanguage('ja');
+            } else if (browserLang.startsWith('en')) {
+                setLanguage('en');
+            } else {
+                setLanguage('pt');
+            }
+        })();
+    </script>
 </body>
 </html>
